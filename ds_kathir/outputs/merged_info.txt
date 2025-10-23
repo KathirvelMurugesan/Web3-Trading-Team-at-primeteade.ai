@@ -1,0 +1,38 @@
+None
+
+Sample descriptive stats:
+                   count unique                                         top   freq                           mean  \
+account            79225     32  0xbee1707d6b44d4d52bfe19e41f8a828645437aab  11124                            NaN   
+coin               79225    183                                        HYPE  22783                            NaN   
+execution price  79225.0    NaN                                         NaN    NaN                   10741.361176   
+size tokens      79225.0    NaN                                         NaN    NaN                    6032.694814   
+size usd         79225.0    NaN                                         NaN    NaN                    5842.277903   
+side               79225      2                                        SELL  41047                            NaN   
+timestamp ist      79225    NaN                                         NaN    NaN  2025-05-01 09:10:16.361502208   
+start position   79225.0    NaN                                         NaN    NaN                   23981.569667   
+direction          79225     10                                   Open Long  20404                            NaN   
+closed pnl       79225.0    NaN                                         NaN    NaN                      71.681477   
+
+                                 min                  25%                  50%                  75%  \
+account                          NaN                  NaN                  NaN                  NaN   
+coin                             NaN                  NaN                  NaN                  NaN   
+execution price             0.000005               4.8038               15.343               145.45   
+size tokens                 0.000001                 2.33                34.59               201.12   
+size usd                         0.0               204.67               662.02              2429.34   
+side                             NaN                  NaN                  NaN                  NaN   
+timestamp ist    2023-01-05 01:06:00  2025-02-02 13:02:00  2025-06-02 19:46:00  2025-10-01 03:49:00   
+start position           -10500000.0            -65.31601             281.9575              12489.0   
+direction                        NaN                  NaN                  NaN                  NaN   
+closed pnl              -117990.1041                  0.0                  0.0             9.008356   
+
+                                 max            std  
+account                          NaN            NaN  
+coin                             NaN            NaN  
+execution price             103265.0     28030.6434  
+size tokens               15822438.0  144919.410077  
+size usd                  3509752.98   29773.237811  
+side                             NaN            NaN  
+timestamp ist    2025-12-04 23:55:00            NaN  
+start position            30509482.0  415346.996105  
+direction                        NaN            NaN  
+closed pnl               135329.0901    1243.590869  
